@@ -18,27 +18,28 @@ sudo python3 setup.py install
 ##Registerbereiche(unvollständig)
 
 - [Beckhoff]
-  - [Beckhoff BC9100 Controller]
+  - [Beckhoff BC9100 Controller] 
     IN: 0
     OUT: 16384(Merkerbereich)
     (lt. Beckhoff Support ist es besser nicht direkt auf den Ausgangsbereich zuzugreifen, deshalb sollte man den Umweg über die Merker nehmen)
 - [Wago]
-  - [Wago 750-342 Controller]
-    IN: 0
+  - [Wago 750-342 Controller] 
+    IN: 0 
     OUT: 0
-  - [Wago 750-341 Controller]
-    IN: 0
-    OUT: 0
-  - [Wago 750-842 Controller]
-    IN: 0
+  - [Wago 750-341 Controller] 
+    IN: 0 
+    OUT: 0 
+  - [Wago 750-842 Controller] 
+    IN: 0 
     OUT: 0
   - [Wago 750-841 Controller]
-    IN: 0
+    IN: 0 
     OUT: 0
   - [Wago 758-870 Controller]
-    IN: 0
+    IN: 0 
     OUT: 0
 </pre>
+
 ##[plugin.conf]
 <pre>
 [modbus]
